@@ -46,7 +46,10 @@ This includes:
 * SVM training
 * BERT fine-tuning
 * Accuracy comparison
-  
+Model Deployment
+
+The trained machine learning and deep learning models are deployed using a Flask-based REST API to enable real-time sentiment prediction.
+
  Model Saving
 Models are saved as:
 
@@ -104,9 +107,3 @@ Future Improvements
 * Optimize model performance further
 Author
 Swetha Babu
-
----
-
-## ⭐ If you like this project
-
-Give it a ⭐ on GitHub!
